@@ -18,3 +18,7 @@ build/
 
 # Deployment files
 *.zip
+
+# Azure publish profiles contain deployment credentials
+*.PublishSettings
+*publish-profile*.xml
